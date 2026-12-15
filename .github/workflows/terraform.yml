@@ -32,8 +32,8 @@ jobs:
       - name: Configure AWS
         uses: aws-actions/configure-aws-credentials@v4
         with:
-          aws-access-key-id: AKIAYYPHCCCNDJI475C4
-          aws-secret-access-key: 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
+          aws-access-key-id: ${{ secrets.aws_access_key_id }}
+          aws-secret-access-key: ${{ secrets.aws_secret_access_key }}
           aws-region: us-east-1
 
       # Install Terraform
