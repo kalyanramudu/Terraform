@@ -62,8 +62,8 @@ jobs:
   terraform-apply:
     needs: terraform-plan
     runs-on: ubuntu-latest
-    environment:
-      name: 
+    environment: 
+      name: dev
 
     steps:
       - name: Checkout
